@@ -1,20 +1,19 @@
-# Festiva Moments | Agentic AI Matchmaker (Frontend)
+# Festiva Moments | AI Matchmaker Interface (Frontend)
 
-🚀 **Live Demo:** [https://vendor-matchmaker-frontend.vercel.app](https://vendor-matchmaker-frontend.vercel.app)
+🌐 **Live Application:** https://vendor-matchmaker-frontend.vercel.app
 
-This is the user interface for the Festiva Moments Vendor Matchmaker. It is a modern, responsive frontend built to interact seamlessly with a decoupled Agentic AI backend. The application allows users to input their event constraints (city, budget, decor/photography allocation) and dynamically fetches curated luxury vendor bundles synthesized by AI.
+This is the responsive, high-performance web interface for the Festiva Moments Vendor Matchmaker application. Built with Next.js, it provides an intuitive user experience for inputting event constraints and interacting with real-time AI-generated luxury vendor proposals.
 
-## 🏗️ Architecture & Tech Stack
+## 🎨 Tech Stack & UI Highlights
 * **Framework:** Next.js (React)
-* **Styling:** Tailwind CSS (Custom luxury branding and responsive design)
-* **State Management:** React Hooks
-* **Deployment:** Vercel (Edge Network)
-* **Notifications:** `react-hot-toast` for graceful error handling and cold-start warnings.
+* **Styling:** Tailwind CSS (Optimized for premium, luxury branding)
+* **Deployment:** Vercel (Edge-network optimized)
+* **State Management:** React Hooks for handling asynchronous API loading states and smooth transitions
 
-## ⚙️ How It Works
-The frontend is completely decoupled from the AI engine. When a user submits a curation request, the application securely communicates with the cloud-hosted FastAPI backend via REST. It handles asynchronous loading states, cold-start warnings for serverless environments, and renders the synthesized AI pitches and vendor data.
+## ⚡ Integration Details
+The interface communicates asynchronously with a decoupled containerized FastAPI backend. It features elegant state handling, including user feedback loops and loading states to manage background AI synthesis gracefully.
 
-## 💻 Local Development
+## 💻 Local Setup
 
 1. Clone the repository:
    ```bash
