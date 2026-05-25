@@ -2,6 +2,9 @@
 
 🌐 **Live Application:** https://vendor-matchmaker-frontend.vercel.app
 
+<img width="1920" height="1080" alt="ai matchmaker gi" src="https://github.com/user-attachments/assets/6541e082-120a-4e09-8a44-47107ca2325b" />
+
+
 This is the responsive, high-performance web interface for the Festiva Moments Vendor Matchmaker application. Built with Next.js, it provides an intuitive user experience for inputting event constraints and interacting with real-time AI-generated luxury vendor proposals.
 
 ## 🎨 Tech Stack & UI Highlights
